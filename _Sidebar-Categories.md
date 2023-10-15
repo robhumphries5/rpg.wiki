@@ -8,8 +8,8 @@
 ## Characters
 * Rolo the Wizard
 * Sunny the dragon
-* Dolph
-* Macin
+* [Dolph](https://github.com/robhumphries5/rpg/wiki/Dolph)
+* Macin[Macin](https://github.com/robhumphries5/rpg/wiki/Macin)
 
 ## Events
 * The Shroomhill annual boat race
