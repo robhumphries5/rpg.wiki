@@ -18,6 +18,7 @@
 ## Lore
 * Shroomhill mushrooms
 * [Enchanted Chickens of the Red Hot Desert](https://github.com/robhumphries5/rpg/wiki/The-Enchanted-Chickens-of-the-Red-Hot-Desert)
+* [Witches sweetcorn](https://github.com/robhumphries5/rpg/wiki/Witches-Sweetcorn)
 
 
 
