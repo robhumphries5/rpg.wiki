@@ -1,5 +1,6 @@
 # Introduction
 A 3 part campaign for 4 year olds.
+The story begins in the village of Shroomhill.
 You are one of two characters:
 1. [Dolph](https://github.com/robhumphries5/rpg/wiki/Dolph), the child of the bravest warrior in the village
 2. [Macin](https://github.com/robhumphries5/rpg/wiki/Macin), the cheekiest practical joker in the village
