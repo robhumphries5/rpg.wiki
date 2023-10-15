@@ -17,8 +17,10 @@ The wizard isn't well enough to join you himself but he will send his familiar [
 Rolo also gives you a bag containing a few items:
 * a map
 * an empty flask
-* A small cage
-* a small saddle
+* a small cage
+* a saddle
+* a rope
+* a bag of shiny gems
 * a few of your favourite cupcakes with magical sparkles in
 
 Sunny can show you where to go on the map. Every time you eat one of the cupcakes they do a different spell so be careful!
