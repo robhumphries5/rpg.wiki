@@ -1,7 +1,5 @@
-# Rolo the wizard's cold
+# Introduction
 A 3 part campaign for 4 year olds.
-
-## Introduction
 You are one of two characters:
 1. Dolph, the child of the bravest warrior in the village
 2. Macin, the cheekiest practical joker in the village
