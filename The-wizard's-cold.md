@@ -1,0 +1,27 @@
+# Rolo the wizard's cold
+A 3 part campaign for 4 year olds.
+
+## Introduction
+You are one of two characters:
+1. Dolph, the child of the bravest warrior in the village
+2. Macin, the cheekiest practical joker in the village
+
+Rolo the wizard has a cold. But it's no ordinary cold, this is a wizards cold! Every time he sneezes someone in the village turns in to a cuddly toy! He urgently needs some magical chicken soup to make him better so he can turn everyone back again. The soup has three ingredients:
+1. Enchanted chicken
+2. Witches sweetcorn
+3. Blessed broth
+
+You must help the wizard by getting these three ingredients and bringing them here so he can make his magical chicken soup.
+
+The wizard isn't well enough to join you himself but he will send his familiar Sunny, a young dragon, with you. Sunny knows the way to find the ingredients and he might be able to help you out if you get stuck.
+
+Rolo also gives you a bag containing a few items:
+* a map
+* an empty flask
+* A small cage
+* a small saddle
+* a few of your favourite cupcakes with magical sparkles in
+
+Sunny can show you where to go on the map. Every time you eat one of the cupcakes they do a different spell so be careful!
+
+Good luck young adventurer!
