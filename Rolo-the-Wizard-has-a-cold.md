@@ -6,7 +6,7 @@ You are one of two characters:
 2. [Macin](https://github.com/robhumphries5/rpg/wiki/Macin), the cheekiest practical joker in the village
 
 [Rolo the Wizard ](https://github.com/robhumphries5/rpg/wiki/Rolo-the-Wizard) has a cold. But it's no ordinary cold, this is a wizards cold! Every time he sneezes someone in the village turns in to a cuddly toy! He urgently needs some magical chicken soup to make him better so he can turn everyone back again. The soup has three ingredients:
-1. Enchanted chicken
+1. [Enchanted Chickens ](https://github.com/robhumphries5/rpg/wiki/The-Enchanted-Chickens-of-the-Red-Hot-Desert)
 2. Witches sweetcorn
 3. Blessed broth
 
