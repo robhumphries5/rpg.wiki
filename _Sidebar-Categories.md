@@ -1,5 +1,5 @@
 ## Campaigns
-* Rolo the Wizard has a cold
+* [Rolo the Wizard has a cold](https://github.com/robhumphries5/rpg/wiki/Rolo-the-wizard's-cold)
 
 ## Places
 * [Shroomhill](https://github.com/robhumphries5/rpg/wiki/Shroomhill)
