@@ -1,7 +1,7 @@
 # Introduction
 A 3 part campaign for 4 year olds.
 You are one of two characters:
-1. Dolph, the child of the bravest warrior in the village
+1. [Dolph](https://github.com/robhumphries5/rpg/wiki/Dolph), the child of the bravest warrior in the village
 2. Macin, the cheekiest practical joker in the village
 
 Rolo the wizard has a cold. But it's no ordinary cold, this is a wizards cold! Every time he sneezes someone in the village turns in to a cuddly toy! He urgently needs some magical chicken soup to make him better so he can turn everyone back again. The soup has three ingredients:
