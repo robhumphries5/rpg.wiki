@@ -4,6 +4,7 @@
 ## Places
 * [Shroomhill](https://github.com/robhumphries5/rpg/wiki/Shroomhill)
 * The Big Blue Lake
+* The Red Hot Desert
 
 ## Characters
 * [Rolo the Wizard](https://github.com/robhumphries5/rpg/wiki/Rolo-the-Wizard)
@@ -16,6 +17,7 @@
 
 ## Lore
 * Shroomhill mushrooms
+* [Enchanted Chickens of the Red Hot Desert](https://github.com/robhumphries5/rpg/wiki/The-Enchanted-Chickens-of-the-Red-Hot-Desert)
 
 
 
