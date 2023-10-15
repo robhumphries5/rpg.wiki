@@ -12,7 +12,7 @@ You are one of two characters:
 
 You must help the wizard by getting these three ingredients and bringing them here so he can make his magical chicken soup.
 
-The wizard isn't well enough to join you himself but he will send his familiar Sunny, a young dragon, with you. Sunny knows the way to find the ingredients and he might be able to help you out if you get stuck.
+The wizard isn't well enough to join you himself but he will send his familiar [Sunny](https://github.com/robhumphries5/rpg/wiki/Sunny-the-dragon), a young dragon, with you. Sunny knows the way to find the ingredients and he might be able to help you out if you get stuck.
 
 Rolo also gives you a bag containing a few items:
 * a map
