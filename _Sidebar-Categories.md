@@ -7,7 +7,7 @@
 
 ## Characters
 * [Rolo the Wizard](https://github.com/robhumphries5/rpg/wiki/Rolo-the-Wizard)
-* Sunny the dragon
+* [Sunny the dragon](https://github.com/robhumphries5/rpg/wiki/Sunny-the-dragon)
 * [Dolph](https://github.com/robhumphries5/rpg/wiki/Dolph)
 * [Macin](https://github.com/robhumphries5/rpg/wiki/Macin)
 
