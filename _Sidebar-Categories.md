@@ -6,7 +6,7 @@
 * The Big Blue Lake
 
 ## Characters
-* Rolo the Wizard
+* [Rolo the Wizard](https://github.com/robhumphries5/rpg/wiki/Rolo-the-Wizard)
 * Sunny the dragon
 * [Dolph](https://github.com/robhumphries5/rpg/wiki/Dolph)
 * [Macin](https://github.com/robhumphries5/rpg/wiki/Macin)
